@@ -1,0 +1,90 @@
+:root {
+   
+    --cor-titulo-jogo: #ffffff;
+    --cor-categoria-jogo: #b1a0c7;
+    --cor-preco-normal: #ffffff;
+    --cor-titulo-promocao: #a855f7; 
+    --cor-texto-promocional: #cf47e4;
+    --cor-preco-antigo: #d8c7f0;
+    --cor-titulo-premium: #f472b6;
+    --cor-preco-premium: #f472b6;
+}
+
+body {
+    background: linear-gradient(135deg, #000000 0%, #120024 50%, #1a0033 100%);
+    background-attachment: fixed;
+    color: #f1eef5;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+h1 {
+    color: #ffffff;
+    font-weight: 800;
+    text-shadow: 0 0 15px rgba(168, 85, 247, 0.6);
+}
+
+h2.border-bottom {
+    color: #c084fc;
+    border-color: rgba(168, 85, 247, 0.3) !important;
+    font-weight: 600;
+    margin-top: 20px;
+}
+
+.secao-promocao {
+    color: var(--cor-titulo-promocao) !important;
+}
+
+.secao-premium {
+    color: var(--cor-titulo-premium) !important;
+}
+
+.card-title {
+    color: var(--cor-titulo-jogo) !important;
+    font-weight: 600;
+}
+
+.card-subtitle {
+    color: var(--cor-categoria-jogo) !important;
+}
+
+.card-text.fw-bold.mt-3 {
+    color: var(--cor-preco-normal);
+}
+
+.border-success {
+    border-color: rgba(168, 85, 247, 0.25) !important;
+}
+
+.card-body .text-success {
+    color: var(--cor-texto-promocional) !important;
+}
+
+.text-decoration-line-through {
+    color: var(--cor-preco-antigo) !important;
+}
+
+.text-success.fs-5 {
+    color: var(--cor-texto-promocional) !important;
+}
+
+.border-danger {
+    border-color: rgba(168, 85, 247, 0.25) !important;
+}
+
+.text-danger.mt-3 {
+    color: var(--cor-preco-premium) !important;
+}
+
+.card {
+    background: rgba(25, 10, 40, 0.65) !important; 
+    border: 1px solid rgba(168, 85, 247, 0.25) !important;
+    border-radius: 14px;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(168, 85, 247, 0.7) !important;
+    box-shadow: 0 10px 25px rgba(168, 85, 247, 0.3);
+}
